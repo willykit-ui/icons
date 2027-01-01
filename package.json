@@ -78,7 +78,7 @@
     "@types/commander": "^2.12.5",
     "@types/ejs": "3.1.5",
     "@types/node": "^22.15.3",
-    "@types/react": "^19.3.0",
+    "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
     "@vitejs/plugin-react": "^4.7.0",
     "@vitest/browser": "^3.0.9",
